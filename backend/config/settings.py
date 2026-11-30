@@ -283,3 +283,21 @@ EMAIL_TIMEOUT = int(mail_environment_value("EMAIL_TIMEOUT", "20"))
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 SUPPORT_EMAIL = mail_environment_value("SUPPORT_EMAIL") or DEFAULT_FROM_EMAIL
 PASSWORD_RESET_TIMEOUT = 60 * 60
+
+
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+        },
+    },
+    "loggers": {
+        "django.request": {
+            "handlers": ["console"],
+            "level": "ERROR",
+            "propagate": True,
+        },
+    },
+}
