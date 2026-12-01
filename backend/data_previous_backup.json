@@ -1,0 +1,5294 @@
+[
+{
+  "model": "sessions.session",
+  "pk": "3vqb7858l2vjrb85c3pcvk1dycndcniq",
+  "fields": {
+    "session_data": ".eJxVjLEOAiEQRP-F2hDhWFgs7f0GAuwqpwaS464y_ruSXKHFNPPezEuEuK0lbJ2XMJM4CSsOv12K-cF1ALrHemsyt7ouc5JDkTvt8tKIn-fd_TsosZfv2iAkYPSWPAK7EaM8GcxOEyGr5CeKbBQckRygcqhh8lZ7cEnTVbw_yfg29Q:1xVPg8:kuFRhtLm7-I86lnESYR8YWJuIBngGvZZJg9ZO7pHd0Q",
+    "expire_date": "2026-12-07T08:45:36.714Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 3,
+  "fields": {
+    "token": 1,
+    "blacklisted_at": "2026-11-22T15:18:12.312Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 5,
+  "fields": {
+    "token": 6,
+    "blacklisted_at": "2026-11-22T15:26:04.146Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 6,
+  "fields": {
+    "token": 7,
+    "blacklisted_at": "2026-11-22T15:42:56.998Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 7,
+  "fields": {
+    "token": 8,
+    "blacklisted_at": "2026-11-22T16:12:13.163Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 8,
+  "fields": {
+    "token": 9,
+    "blacklisted_at": "2026-11-22T16:26:33.300Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 10,
+  "fields": {
+    "token": 10,
+    "blacklisted_at": "2026-11-23T01:57:08.370Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 14,
+  "fields": {
+    "token": 17,
+    "blacklisted_at": "2026-11-23T07:19:45.813Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 18,
+  "fields": {
+    "token": 21,
+    "blacklisted_at": "2026-11-23T07:36:17.313Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 19,
+  "fields": {
+    "token": 22,
+    "blacklisted_at": "2026-11-23T08:16:02.839Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 23,
+  "fields": {
+    "token": 24,
+    "blacklisted_at": "2026-11-23T08:19:57.778Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 24,
+  "fields": {
+    "token": 27,
+    "blacklisted_at": "2026-11-23T10:10:02.538Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$KpbERIxUkuxTb1262YelSi$NfA/DbhycWgXgkKC82wUn4dqrMyw4MlBp4WEJnY83Yk=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "geetha",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-22T12:33:07.927Z",
+    "email": "geetharamalingam6@gmail.com",
+    "phone_number": "987456123",
+    "email_verified": true,
+    "pending_email": "",
+    "email_verification_token_hash": "",
+    "email_verification_sent_at": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$dPUT4yAkOF78AAsImJAzrI$oPTcpTCQ0Q0vfJHdPEawx0tW9h644F30mANzbybAvgk=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "geetha",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-22T15:27:25.768Z",
+    "email": "geethakarthikeyan558@gmail.com",
+    "phone_number": "",
+    "email_verified": false,
+    "pending_email": "",
+    "email_verification_token_hash": "771fa76ba0e565a48ada1dc64ebeca3d69b66c06882b7368054151bab6fd0f3e",
+    "email_verification_sent_at": "2026-11-22T16:50:42.512Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$9Ga6me5nF6jqllImI4ZKJZ$bHzYnSsG7A3p89G2rx7v/2UDZEVq3cCY2nPnGyR+eu0=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "malathi",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-22T15:48:40.284Z",
+    "email": "malathiramalingam526@gmail.com",
+    "phone_number": "",
+    "email_verified": false,
+    "pending_email": "",
+    "email_verification_token_hash": "b1777e8e49f1b625378a97698fd766fd11d16e7fa4cab944d9467530656d08f0",
+    "email_verification_sent_at": "2026-11-22T15:56:37.011Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$8zEYAc7hQUXgEiAIUMf6vp$cX2TGaWdx6tv1RhMLlaZypZ0DftKN/rX0aUrOmT6m3A=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "geetha",
+    "last_name": "ramalingam",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-23T08:22:15.057Z",
+    "email": "user@gmail.com",
+    "phone_number": "",
+    "email_verified": false,
+    "pending_email": "",
+    "email_verification_token_hash": "b9c2c2b991649a92c304177a123add9ad2a02d878b84750219678272e8430dce",
+    "email_verification_sent_at": "2026-11-23T08:22:16.133Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$nHwc6MDAHzt3AMu4Dag489$ISKrRxoSTRCyB8Mshw0DOyzwGrMVl0lCnZXfvb5ta20=",
+    "last_login": "2026-11-23T08:45:36.693Z",
+    "is_superuser": true,
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-23T08:44:38.835Z",
+    "email": "geetha@gmail.com",
+    "phone_number": "",
+    "email_verified": true,
+    "pending_email": "",
+    "email_verification_token_hash": "",
+    "email_verification_sent_at": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "avatar": "",
+    "created_at": "2026-11-22T12:33:09.305Z",
+    "updated_at": "2026-11-22T12:33:09.305Z"
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "geethakarthikeyan558@gmail.com"
+    ],
+    "avatar": "",
+    "created_at": "2026-11-22T15:27:27.096Z",
+    "updated_at": "2026-11-22T15:27:27.096Z"
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "malathiramalingam526@gmail.com"
+    ],
+    "avatar": "",
+    "created_at": "2026-11-22T15:48:41.172Z",
+    "updated_at": "2026-11-22T15:48:41.172Z"
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "user@gmail.com"
+    ],
+    "avatar": "",
+    "created_at": "2026-11-23T08:22:16.124Z",
+    "updated_at": "2026-11-23T08:22:16.124Z"
+  }
+},
+{
+  "model": "accounts.address",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "label": "Home",
+    "full_name": "Geetha",
+    "phone_number": "987456321",
+    "address_line_1": "307 sathya nagar",
+    "address_line_2": "",
+    "city": "salem",
+    "state": "tamilnadu",
+    "postal_code": "636003",
+    "country": "India",
+    "delivery_instructions": "",
+    "is_default": true,
+    "created_at": "2026-11-22T15:05:01.003Z",
+    "updated_at": "2026-11-22T15:05:01.003Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 1,
+  "fields": {
+    "name": "Living Room",
+    "slug": "living-room",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.677Z",
+    "updated_at": "2026-11-21T16:32:35.677Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 2,
+  "fields": {
+    "name": "Dining Room",
+    "slug": "dining-room",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.707Z",
+    "updated_at": "2026-11-21T16:32:35.707Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 3,
+  "fields": {
+    "name": "Bedroom",
+    "slug": "bedroom",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.718Z",
+    "updated_at": "2026-11-21T16:32:35.718Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 4,
+  "fields": {
+    "name": "Home Office",
+    "slug": "home-office",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.729Z",
+    "updated_at": "2026-11-21T16:32:35.729Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 5,
+  "fields": {
+    "name": "Hallway",
+    "slug": "hallway",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.739Z",
+    "updated_at": "2026-11-21T16:32:35.739Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 6,
+  "fields": {
+    "name": "Outdoor",
+    "slug": "outdoor",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.749Z",
+    "updated_at": "2026-11-21T16:32:35.749Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 7,
+  "fields": {
+    "name": "Home Decor",
+    "slug": "home-decor",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.757Z",
+    "updated_at": "2026-11-21T16:32:35.757Z"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 8,
+  "fields": {
+    "name": "Prayer Room",
+    "slug": "prayer-room",
+    "description": "",
+    "image": "",
+    "parent": null,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.244Z",
+    "updated_at": "2026-11-22T05:46:24.244Z"
+  }
+},
+{
+  "model": "products.brand",
+  "pk": 1,
+  "fields": {
+    "name": "FurniNest Studio",
+    "slug": "furninest-studio",
+    "description": "A sample brand for the local demo catalog.",
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.805Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Maison Upholstered Accent Chair",
+    "slug": "maison-upholstered-accent-chair",
+    "sku": "DEMO-MAISON-CHAIR",
+    "description": "Maison Upholstered Accent Chair brings thoughtful proportions and warm, natural materials to a considered home.",
+    "price": "28990.00",
+    "discount_price": "24970.00",
+    "stock_quantity": 8,
+    "material": "Velvet and solid wood",
+    "color": "Olive",
+    "dimensions": "74 × 68 × 82 cm",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.816Z",
+    "updated_at": "2026-11-21T16:32:35.816Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Willow Counter Stool",
+    "slug": "willow-counter-stool",
+    "sku": "DEMO-WILLOW-STOOL",
+    "description": "Willow Counter Stool brings thoughtful proportions and warm, natural materials to a considered home.",
+    "price": "12490.00",
+    "discount_price": "10990.00",
+    "stock_quantity": 12,
+    "material": "Solid wood",
+    "color": "White oak",
+    "dimensions": "42 × 42 × 66 cm",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.840Z",
+    "updated_at": "2026-11-21T16:32:35.840Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Linea Velvet Sofa",
+    "slug": "linea-velvet-sofa",
+    "sku": "DEMO-LINEA-SOFA",
+    "description": "Linea Velvet Sofa brings thoughtful proportions and warm, natural materials to a considered home.",
+    "price": "89500.00",
+    "discount_price": null,
+    "stock_quantity": 4,
+    "material": "Velvet and solid wood",
+    "color": "Deep teal",
+    "dimensions": "198 × 86 × 78 cm",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.855Z",
+    "updated_at": "2026-11-21T16:32:35.855Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Sola Dining Table",
+    "slug": "sola-dining-table",
+    "sku": "DEMO-SOLA-DINING",
+    "description": "Sola Dining Table brings thoughtful proportions and warm, natural materials to a considered home.",
+    "price": "45900.00",
+    "discount_price": "42200.00",
+    "stock_quantity": 4,
+    "material": "Engineered wood and beech",
+    "color": "Warm white",
+    "dimensions": "110 cm diameter × 75 cm",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.875Z",
+    "updated_at": "2026-11-23T08:24:45.092Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Kinari Leather Sofa",
+    "slug": "kinari-leather-sofa",
+    "sku": "DEMO-KINARI-SOFA",
+    "description": "Kinari Leather Sofa brings thoughtful proportions and warm, natural materials to a considered home.",
+    "price": "112000.00",
+    "discount_price": null,
+    "stock_quantity": 3,
+    "material": "Leather and hardwood",
+    "color": "Cognac",
+    "dimensions": "210 × 92 × 80 cm",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.894Z",
+    "updated_at": "2026-11-21T16:32:35.894Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Nami Coffee Table",
+    "slug": "nami-coffee-table",
+    "sku": "DEMO-NAMI-TABLE",
+    "description": "Nami Coffee Table brings thoughtful proportions and warm, natural materials to a considered home.",
+    "price": "18900.00",
+    "discount_price": "16900.00",
+    "stock_quantity": 7,
+    "material": "Solid ash",
+    "color": "Natural",
+    "dimensions": "90 × 60 × 38 cm",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-21T16:32:35.912Z",
+    "updated_at": "2026-11-23T06:30:43.464Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Serein Sofa",
+    "slug": "living-room-05-serein-sofa",
+    "sku": "DEMO-LIVINGROOM-05",
+    "description": "Serein Sofa brings warm materials and considered proportions to a thoughtfully furnished living room.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.288Z",
+    "updated_at": "2026-11-22T05:46:24.288Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Arden Lounge Chair",
+    "slug": "living-room-06-arden-lounge-chair",
+    "sku": "DEMO-LIVINGROOM-06",
+    "description": "Arden Lounge Chair brings warm materials and considered proportions to a thoughtfully furnished living room.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.307Z",
+    "updated_at": "2026-11-22T05:46:24.307Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Nami Side Table",
+    "slug": "living-room-07-nami-side-table",
+    "sku": "DEMO-LIVINGROOM-07",
+    "description": "Nami Side Table brings warm materials and considered proportions to a thoughtfully furnished living room.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.327Z",
+    "updated_at": "2026-11-22T05:46:24.327Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Cove Media Console",
+    "slug": "living-room-08-cove-media-console",
+    "sku": "DEMO-LIVINGROOM-08",
+    "description": "Cove Media Console brings warm materials and considered proportions to a thoughtfully furnished living room.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.343Z",
+    "updated_at": "2026-11-22T05:46:24.343Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Sola Dining Chair",
+    "slug": "dining-room-03-sola-dining-chair",
+    "sku": "DEMO-DININGROOM-03",
+    "description": "Sola Dining Chair brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.361Z",
+    "updated_at": "2026-11-22T05:46:24.361Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Linea Dining Table",
+    "slug": "dining-room-04-linea-dining-table",
+    "sku": "DEMO-DININGROOM-04",
+    "description": "Linea Dining Table brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.382Z",
+    "updated_at": "2026-11-22T05:46:24.382Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Cleo Sideboard",
+    "slug": "dining-room-05-cleo-sideboard",
+    "sku": "DEMO-DININGROOM-05",
+    "description": "Cleo Sideboard brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.399Z",
+    "updated_at": "2026-11-22T05:46:24.399Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Mira Bar Stool",
+    "slug": "dining-room-06-mira-bar-stool",
+    "sku": "DEMO-DININGROOM-06",
+    "description": "Mira Bar Stool brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.415Z",
+    "updated_at": "2026-11-22T05:46:24.415Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Kora Bench",
+    "slug": "dining-room-07-kora-bench",
+    "sku": "DEMO-DININGROOM-07",
+    "description": "Kora Bench brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.432Z",
+    "updated_at": "2026-11-22T05:46:24.432Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Elio Console",
+    "slug": "dining-room-08-elio-console",
+    "sku": "DEMO-DININGROOM-08",
+    "description": "Elio Console brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.449Z",
+    "updated_at": "2026-11-22T05:46:24.449Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Nora Bed",
+    "slug": "bedroom-01-nora-bed",
+    "sku": "DEMO-BEDROOM-01",
+    "description": "Nora Bed brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "16360.00",
+    "discount_price": null,
+    "stock_quantity": 6,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Natural",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.465Z",
+    "updated_at": "2026-11-22T05:46:24.465Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Luma Bedside Table",
+    "slug": "bedroom-02-luma-bedside-table",
+    "sku": "DEMO-BEDROOM-02",
+    "description": "Luma Bedside Table brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "19730.00",
+    "discount_price": null,
+    "stock_quantity": 7,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Warm oak",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.482Z",
+    "updated_at": "2026-11-22T05:46:24.482Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Aeris Wardrobe",
+    "slug": "bedroom-03-aeris-wardrobe",
+    "sku": "DEMO-BEDROOM-03",
+    "description": "Aeris Wardrobe brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.499Z",
+    "updated_at": "2026-11-22T05:46:24.499Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Kira Dresser",
+    "slug": "bedroom-04-kira-dresser",
+    "sku": "DEMO-BEDROOM-04",
+    "description": "Kira Dresser brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.514Z",
+    "updated_at": "2026-11-22T05:46:24.514Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 21,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Solace Bench",
+    "slug": "bedroom-05-solace-bench",
+    "sku": "DEMO-BEDROOM-05",
+    "description": "Solace Bench brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.532Z",
+    "updated_at": "2026-11-22T05:46:24.532Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 22,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Orla Nightstand",
+    "slug": "bedroom-06-orla-nightstand",
+    "sku": "DEMO-BEDROOM-06",
+    "description": "Orla Nightstand brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.551Z",
+    "updated_at": "2026-11-22T05:46:24.551Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 23,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Eira Headboard",
+    "slug": "bedroom-07-eira-headboard",
+    "sku": "DEMO-BEDROOM-07",
+    "description": "Eira Headboard brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.582Z",
+    "updated_at": "2026-11-22T05:46:24.582Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 24,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Vale Linen Chest",
+    "slug": "bedroom-08-vale-linen-chest",
+    "sku": "DEMO-BEDROOM-08",
+    "description": "Vale Linen Chest brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.613Z",
+    "updated_at": "2026-11-22T05:46:24.613Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 25,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Aster Writing Desk",
+    "slug": "home-office-01-aster-writing-desk",
+    "sku": "DEMO-HOMEOFFICE-01",
+    "description": "Aster Writing Desk brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "16360.00",
+    "discount_price": null,
+    "stock_quantity": 6,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Natural",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.632Z",
+    "updated_at": "2026-11-22T05:46:24.632Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 26,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Haven Task Chair",
+    "slug": "home-office-02-haven-task-chair",
+    "sku": "DEMO-HOMEOFFICE-02",
+    "description": "Haven Task Chair brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "19730.00",
+    "discount_price": null,
+    "stock_quantity": 7,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Warm oak",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.651Z",
+    "updated_at": "2026-11-22T05:46:24.651Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 27,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Crest Office Shelf",
+    "slug": "home-office-03-crest-office-shelf",
+    "sku": "DEMO-HOMEOFFICE-03",
+    "description": "Crest Office Shelf brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.671Z",
+    "updated_at": "2026-11-22T05:46:24.671Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 28,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Studio Cabinet",
+    "slug": "home-office-04-studio-cabinet",
+    "sku": "DEMO-HOMEOFFICE-04",
+    "description": "Studio Cabinet brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.690Z",
+    "updated_at": "2026-11-22T05:46:24.690Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 29,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Arc Desk Lamp",
+    "slug": "home-office-05-arc-desk-lamp",
+    "sku": "DEMO-HOMEOFFICE-05",
+    "description": "Arc Desk Lamp brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.705Z",
+    "updated_at": "2026-11-22T05:46:24.705Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 30,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Plinth Bookcase",
+    "slug": "home-office-06-plinth-bookcase",
+    "sku": "DEMO-HOMEOFFICE-06",
+    "description": "Plinth Bookcase brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.722Z",
+    "updated_at": "2026-11-22T05:46:24.722Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 31,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Focus Wall Unit",
+    "slug": "home-office-07-focus-wall-unit",
+    "sku": "DEMO-HOMEOFFICE-07",
+    "description": "Focus Wall Unit brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.739Z",
+    "updated_at": "2026-11-22T05:46:24.739Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 32,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Juniper Office Table",
+    "slug": "home-office-08-juniper-office-table",
+    "sku": "DEMO-HOMEOFFICE-08",
+    "description": "Juniper Office Table brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.756Z",
+    "updated_at": "2026-11-22T05:46:24.756Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 33,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Entry Console",
+    "slug": "hallway-01-entry-console",
+    "sku": "DEMO-HALLWAY-01",
+    "description": "Entry Console brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "16360.00",
+    "discount_price": null,
+    "stock_quantity": 5,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Natural",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.774Z",
+    "updated_at": "2026-11-23T08:24:45.102Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 34,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Avenue Shoe Cabinet",
+    "slug": "hallway-02-avenue-shoe-cabinet",
+    "sku": "DEMO-HALLWAY-02",
+    "description": "Avenue Shoe Cabinet brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "19730.00",
+    "discount_price": null,
+    "stock_quantity": 7,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Warm oak",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.791Z",
+    "updated_at": "2026-11-22T05:46:24.791Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 35,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Cedar Hall Bench",
+    "slug": "hallway-03-cedar-hall-bench",
+    "sku": "DEMO-HALLWAY-03",
+    "description": "Cedar Hall Bench brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.805Z",
+    "updated_at": "2026-11-22T05:46:24.805Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 36,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Mirror Console",
+    "slug": "hallway-04-mirror-console",
+    "sku": "DEMO-HALLWAY-04",
+    "description": "Mirror Console brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.821Z",
+    "updated_at": "2026-11-22T05:46:24.821Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 37,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Mont Hall Table",
+    "slug": "hallway-05-mont-hall-table",
+    "sku": "DEMO-HALLWAY-05",
+    "description": "Mont Hall Table brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.840Z",
+    "updated_at": "2026-11-22T05:46:24.840Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 38,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Tide Storage Cabinet",
+    "slug": "hallway-06-tide-storage-cabinet",
+    "sku": "DEMO-HALLWAY-06",
+    "description": "Tide Storage Cabinet brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.856Z",
+    "updated_at": "2026-11-22T05:46:24.856Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 39,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Lattice Wall Shelf",
+    "slug": "hallway-07-lattice-wall-shelf",
+    "sku": "DEMO-HALLWAY-07",
+    "description": "Lattice Wall Shelf brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.872Z",
+    "updated_at": "2026-11-22T05:46:24.872Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 40,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Alto Umbrella Stand",
+    "slug": "hallway-08-alto-umbrella-stand",
+    "sku": "DEMO-HALLWAY-08",
+    "description": "Alto Umbrella Stand brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.890Z",
+    "updated_at": "2026-11-22T05:46:24.890Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 41,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Terra Lounge Chair",
+    "slug": "outdoor-01-terra-lounge-chair",
+    "sku": "DEMO-OUTDOOR-01",
+    "description": "Terra Lounge Chair brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "16360.00",
+    "discount_price": null,
+    "stock_quantity": 4,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Natural",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.907Z",
+    "updated_at": "2026-11-22T16:11:41.875Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 42,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Garden Dining Table",
+    "slug": "outdoor-02-garden-dining-table",
+    "sku": "DEMO-OUTDOOR-02",
+    "description": "Garden Dining Table brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "19730.00",
+    "discount_price": null,
+    "stock_quantity": 7,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Warm oak",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.922Z",
+    "updated_at": "2026-11-22T05:46:24.922Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 43,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Pine Outdoor Bench",
+    "slug": "outdoor-03-pine-outdoor-bench",
+    "sku": "DEMO-OUTDOOR-03",
+    "description": "Pine Outdoor Bench brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.939Z",
+    "updated_at": "2026-11-22T05:46:24.939Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 44,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Cove Patio Sofa",
+    "slug": "outdoor-04-cove-patio-sofa",
+    "sku": "DEMO-OUTDOOR-04",
+    "description": "Cove Patio Sofa brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.955Z",
+    "updated_at": "2026-11-22T05:46:24.955Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 45,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Luma Side Table",
+    "slug": "outdoor-05-luma-side-table",
+    "sku": "DEMO-OUTDOOR-05",
+    "description": "Luma Side Table brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.972Z",
+    "updated_at": "2026-11-22T05:46:24.972Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 46,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Woven Outdoor Stool",
+    "slug": "outdoor-06-woven-outdoor-stool",
+    "sku": "DEMO-OUTDOOR-06",
+    "description": "Woven Outdoor Stool brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:24.989Z",
+    "updated_at": "2026-11-22T05:46:24.989Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 47,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Sunset Planter",
+    "slug": "outdoor-07-sunset-planter",
+    "sku": "DEMO-OUTDOOR-07",
+    "description": "Sunset Planter brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.007Z",
+    "updated_at": "2026-11-22T05:46:25.007Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 48,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Shade Bistro Set",
+    "slug": "outdoor-08-shade-bistro-set",
+    "sku": "DEMO-OUTDOOR-08",
+    "description": "Shade Bistro Set brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.025Z",
+    "updated_at": "2026-11-22T15:05:15.695Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 49,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Arco Ceramic Vase",
+    "slug": "home-decor-01-arco-ceramic-vase",
+    "sku": "DEMO-HOMEDECOR-01",
+    "description": "Arco Ceramic Vase brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "16360.00",
+    "discount_price": null,
+    "stock_quantity": 2,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Natural",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.049Z",
+    "updated_at": "2026-11-23T08:24:45.106Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 50,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Noma Table Lamp",
+    "slug": "home-decor-02-noma-table-lamp",
+    "sku": "DEMO-HOMEDECOR-02",
+    "description": "Noma Table Lamp brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "19730.00",
+    "discount_price": null,
+    "stock_quantity": 7,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Warm oak",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.064Z",
+    "updated_at": "2026-11-22T05:46:25.064Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 51,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Sage Wall Mirror",
+    "slug": "home-decor-03-sage-wall-mirror",
+    "sku": "DEMO-HOMEDECOR-03",
+    "description": "Sage Wall Mirror brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.080Z",
+    "updated_at": "2026-11-22T05:46:25.080Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 52,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Hearth Candle Set",
+    "slug": "home-decor-04-hearth-candle-set",
+    "sku": "DEMO-HOMEDECOR-04",
+    "description": "Hearth Candle Set brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.098Z",
+    "updated_at": "2026-11-22T05:46:25.098Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 53,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Woven Floor Basket",
+    "slug": "home-decor-05-woven-floor-basket",
+    "sku": "DEMO-HOMEDECOR-05",
+    "description": "Woven Floor Basket brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.114Z",
+    "updated_at": "2026-11-22T05:46:25.114Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 54,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Cloud Cushion",
+    "slug": "home-decor-06-cloud-cushion",
+    "sku": "DEMO-HOMEDECOR-06",
+    "description": "Cloud Cushion brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.132Z",
+    "updated_at": "2026-11-22T05:46:25.132Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 55,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Sculpted Side Bowl",
+    "slug": "home-decor-07-sculpted-side-bowl",
+    "sku": "DEMO-HOMEDECOR-07",
+    "description": "Sculpted Side Bowl brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.149Z",
+    "updated_at": "2026-11-22T05:46:25.149Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 56,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Botanical Art Frame",
+    "slug": "home-decor-08-botanical-art-frame",
+    "sku": "DEMO-HOMEDECOR-08",
+    "description": "Botanical Art Frame brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.165Z",
+    "updated_at": "2026-11-23T07:49:49.004Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 57,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Stillness Prayer Mat",
+    "slug": "prayer-room-01-stillness-prayer-mat",
+    "sku": "DEMO-PRAYERROOM-01",
+    "description": "Stillness Prayer Mat brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "16360.00",
+    "discount_price": null,
+    "stock_quantity": 2,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Natural",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.183Z",
+    "updated_at": "2026-11-22T16:11:00.403Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 58,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Serene Floor Cushion",
+    "slug": "prayer-room-02-serene-floor-cushion",
+    "sku": "DEMO-PRAYERROOM-02",
+    "description": "Serene Floor Cushion brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "19730.00",
+    "discount_price": null,
+    "stock_quantity": 7,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Warm oak",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.199Z",
+    "updated_at": "2026-11-22T05:46:25.199Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 59,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Quiet Reading Chair",
+    "slug": "prayer-room-03-quiet-reading-chair",
+    "sku": "DEMO-PRAYERROOM-03",
+    "description": "Quiet Reading Chair brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "23100.00",
+    "discount_price": "20960.00",
+    "stock_quantity": 8,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Soft linen",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.214Z",
+    "updated_at": "2026-11-22T05:46:25.214Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 60,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Reflection Console",
+    "slug": "prayer-room-04-reflection-console",
+    "sku": "DEMO-PRAYERROOM-04",
+    "description": "Reflection Console brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "26470.00",
+    "discount_price": null,
+    "stock_quantity": 9,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Walnut",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.232Z",
+    "updated_at": "2026-11-22T05:46:25.232Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 61,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Peace Wall Shelf",
+    "slug": "prayer-room-05-peace-wall-shelf",
+    "sku": "DEMO-PRAYERROOM-05",
+    "description": "Peace Wall Shelf brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "29840.00",
+    "discount_price": null,
+    "stock_quantity": 10,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Stone",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.248Z",
+    "updated_at": "2026-11-22T05:46:25.248Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 62,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Meditation Stool",
+    "slug": "prayer-room-06-meditation-stool",
+    "sku": "DEMO-PRAYERROOM-06",
+    "description": "Meditation Stool brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "33210.00",
+    "discount_price": "29930.00",
+    "stock_quantity": 11,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Olive",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.264Z",
+    "updated_at": "2026-11-22T05:46:25.264Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 63,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Tranquil Low Table",
+    "slug": "prayer-room-07-tranquil-low-table",
+    "sku": "DEMO-PRAYERROOM-07",
+    "description": "Tranquil Low Table brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "36580.00",
+    "discount_price": null,
+    "stock_quantity": 12,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Sand",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.280Z",
+    "updated_at": "2026-11-22T05:46:25.280Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 64,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Devotion Storage Cabinet",
+    "slug": "prayer-room-08-devotion-storage-cabinet",
+    "sku": "DEMO-PRAYERROOM-08",
+    "description": "Devotion Storage Cabinet brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "39950.00",
+    "discount_price": null,
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Charcoal",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:46:25.298Z",
+    "updated_at": "2026-11-22T05:46:25.298Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 65,
+  "fields": {
+    "category": 1,
+    "brand": 1,
+    "name": "Serein Sofa",
+    "slug": "living-room-09-serein-sofa",
+    "sku": "DEMO-LIVINGROOM-09",
+    "description": "Serein Sofa brings warm materials and considered proportions to a thoughtfully furnished living room.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 14,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.301Z",
+    "updated_at": "2026-11-22T05:50:56.301Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 66,
+  "fields": {
+    "category": 2,
+    "brand": 1,
+    "name": "Sola Dining Chair",
+    "slug": "dining-room-09-sola-dining-chair",
+    "sku": "DEMO-DININGROOM-09",
+    "description": "Sola Dining Chair brings warm materials and considered proportions to a thoughtfully furnished dining room.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 14,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.364Z",
+    "updated_at": "2026-11-22T05:50:56.364Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 67,
+  "fields": {
+    "category": 3,
+    "brand": 1,
+    "name": "Nora Bed",
+    "slug": "bedroom-09-nora-bed",
+    "sku": "DEMO-BEDROOM-09",
+    "description": "Nora Bed brings warm materials and considered proportions to a thoughtfully furnished bedroom.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 14,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.380Z",
+    "updated_at": "2026-11-22T05:50:56.380Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 68,
+  "fields": {
+    "category": 4,
+    "brand": 1,
+    "name": "Aster Writing Desk",
+    "slug": "home-office-09-aster-writing-desk",
+    "sku": "DEMO-HOMEOFFICE-09",
+    "description": "Aster Writing Desk brings warm materials and considered proportions to a thoughtfully furnished home office.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.398Z",
+    "updated_at": "2026-11-22T15:05:15.730Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 69,
+  "fields": {
+    "category": 5,
+    "brand": 1,
+    "name": "Entry Console",
+    "slug": "hallway-09-entry-console",
+    "sku": "DEMO-HALLWAY-09",
+    "description": "Entry Console brings warm materials and considered proportions to a thoughtfully furnished hallway.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 14,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.415Z",
+    "updated_at": "2026-11-22T05:50:56.415Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 70,
+  "fields": {
+    "category": 6,
+    "brand": 1,
+    "name": "Terra Lounge Chair",
+    "slug": "outdoor-09-terra-lounge-chair",
+    "sku": "DEMO-OUTDOOR-09",
+    "description": "Terra Lounge Chair brings warm materials and considered proportions to a thoughtfully furnished outdoor.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 14,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.443Z",
+    "updated_at": "2026-11-22T05:50:56.443Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 71,
+  "fields": {
+    "category": 7,
+    "brand": 1,
+    "name": "Arco Ceramic Vase",
+    "slug": "home-decor-09-arco-ceramic-vase",
+    "sku": "DEMO-HOMEDECOR-09",
+    "description": "Arco Ceramic Vase brings warm materials and considered proportions to a thoughtfully furnished home decor.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 13,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.464Z",
+    "updated_at": "2026-11-23T07:49:49.017Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 72,
+  "fields": {
+    "category": 8,
+    "brand": 1,
+    "name": "Stillness Prayer Mat",
+    "slug": "prayer-room-09-stillness-prayer-mat",
+    "sku": "DEMO-PRAYERROOM-09",
+    "description": "Stillness Prayer Mat brings warm materials and considered proportions to a thoughtfully furnished prayer room.",
+    "price": "43320.00",
+    "discount_price": "38900.00",
+    "stock_quantity": 14,
+    "material": "Wood, fabric, and natural finishes",
+    "color": "Terracotta",
+    "dimensions": "Made for comfortable everyday use",
+    "weight_kg": null,
+    "specifications": {},
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-11-22T05:50:56.481Z",
+    "updated_at": "2026-11-22T05:50:56.481Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Olive upholstered accent chair with a wooden frame",
+    "sort_order": 0,
+    "created_at": "2026-11-21T16:32:35.830Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Whitewashed wooden counter stool",
+    "sort_order": 0,
+    "created_at": "2026-11-21T16:32:35.847Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 3,
+  "fields": {
+    "product": 3,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Teal velvet sofa with tapered wooden legs",
+    "sort_order": 0,
+    "created_at": "2026-11-21T16:32:35.865Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 4,
+  "fields": {
+    "product": 4,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Round white dining table with natural wood legs",
+    "sort_order": 0,
+    "created_at": "2026-11-21T16:32:35.885Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 5,
+  "fields": {
+    "product": 5,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Warm tan leather sofa",
+    "sort_order": 0,
+    "created_at": "2026-11-21T16:32:35.903Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 6,
+  "fields": {
+    "product": 6,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Low natural-wood coffee table in a calm living room",
+    "sort_order": 0,
+    "created_at": "2026-11-21T16:32:35.921Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 7,
+  "fields": {
+    "product": 7,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Serein Sofa in Living Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.300Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 8,
+  "fields": {
+    "product": 8,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Arden Lounge Chair in Living Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.317Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 9,
+  "fields": {
+    "product": 9,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Nami Side Table in Living Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.337Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 10,
+  "fields": {
+    "product": 10,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Cove Media Console in Living Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.352Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 11,
+  "fields": {
+    "product": 11,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Sola Dining Chair in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.371Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 12,
+  "fields": {
+    "product": 12,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Linea Dining Table in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.390Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 13,
+  "fields": {
+    "product": 13,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Cleo Sideboard in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.406Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 14,
+  "fields": {
+    "product": 14,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Mira Bar Stool in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.423Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 15,
+  "fields": {
+    "product": 15,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Kora Bench in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.440Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 16,
+  "fields": {
+    "product": 16,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Elio Console in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.456Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 17,
+  "fields": {
+    "product": 17,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Nora Bed in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.472Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 18,
+  "fields": {
+    "product": 18,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Luma Bedside Table in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.490Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 19,
+  "fields": {
+    "product": 19,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Aeris Wardrobe in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.506Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 20,
+  "fields": {
+    "product": 20,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Kira Dresser in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.522Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 21,
+  "fields": {
+    "product": 21,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Solace Bench in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.541Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 22,
+  "fields": {
+    "product": 22,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Orla Nightstand in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.571Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 23,
+  "fields": {
+    "product": 23,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Eira Headboard in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.597Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 24,
+  "fields": {
+    "product": 24,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Vale Linen Chest in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.620Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 25,
+  "fields": {
+    "product": 25,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Aster Writing Desk in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.641Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 26,
+  "fields": {
+    "product": 26,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Haven Task Chair in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.660Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 27,
+  "fields": {
+    "product": 27,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Crest Office Shelf in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.682Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 28,
+  "fields": {
+    "product": 28,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Studio Cabinet in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.698Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 29,
+  "fields": {
+    "product": 29,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Arc Desk Lamp in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.714Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 30,
+  "fields": {
+    "product": 30,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Plinth Bookcase in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.730Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 31,
+  "fields": {
+    "product": 31,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Focus Wall Unit in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.748Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 32,
+  "fields": {
+    "product": 32,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Juniper Office Table in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.765Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 33,
+  "fields": {
+    "product": 33,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Entry Console in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.784Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 34,
+  "fields": {
+    "product": 34,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Avenue Shoe Cabinet in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.799Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 35,
+  "fields": {
+    "product": 35,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Cedar Hall Bench in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.814Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 36,
+  "fields": {
+    "product": 36,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Mirror Console in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.831Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 37,
+  "fields": {
+    "product": 37,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Mont Hall Table in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.849Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 38,
+  "fields": {
+    "product": 38,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Tide Storage Cabinet in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.864Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 39,
+  "fields": {
+    "product": 39,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Lattice Wall Shelf in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.881Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 40,
+  "fields": {
+    "product": 40,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Alto Umbrella Stand in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.899Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 41,
+  "fields": {
+    "product": 41,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Terra Lounge Chair in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.915Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 42,
+  "fields": {
+    "product": 42,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Garden Dining Table in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.931Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 43,
+  "fields": {
+    "product": 43,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Pine Outdoor Bench in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.948Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 44,
+  "fields": {
+    "product": 44,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Cove Patio Sofa in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.964Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 45,
+  "fields": {
+    "product": 45,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Luma Side Table in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.982Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 46,
+  "fields": {
+    "product": 46,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Woven Outdoor Stool in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:24.998Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 47,
+  "fields": {
+    "product": 47,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Sunset Planter in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.016Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 48,
+  "fields": {
+    "product": 48,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Shade Bistro Set in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.040Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 49,
+  "fields": {
+    "product": 49,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Arco Ceramic Vase in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.056Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 50,
+  "fields": {
+    "product": 50,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Noma Table Lamp in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.072Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 51,
+  "fields": {
+    "product": 51,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Sage Wall Mirror in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.090Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 52,
+  "fields": {
+    "product": 52,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Hearth Candle Set in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.106Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 53,
+  "fields": {
+    "product": 53,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Woven Floor Basket in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.123Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 54,
+  "fields": {
+    "product": 54,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Cloud Cushion in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.140Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 55,
+  "fields": {
+    "product": 55,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Sculpted Side Bowl in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.157Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 56,
+  "fields": {
+    "product": 56,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Botanical Art Frame in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.172Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 57,
+  "fields": {
+    "product": 57,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Stillness Prayer Mat in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.190Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 58,
+  "fields": {
+    "product": 58,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Serene Floor Cushion in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.206Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 59,
+  "fields": {
+    "product": 59,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Quiet Reading Chair in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.221Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 60,
+  "fields": {
+    "product": 60,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Reflection Console in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.239Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 61,
+  "fields": {
+    "product": 61,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Peace Wall Shelf in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.255Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 62,
+  "fields": {
+    "product": 62,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Meditation Stool in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.271Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 63,
+  "fields": {
+    "product": 63,
+    "image": "products/demo/sola-dining-table.jpg",
+    "alt_text": "Tranquil Low Table in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.289Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 64,
+  "fields": {
+    "product": 64,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Devotion Storage Cabinet in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:46:25.306Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 65,
+  "fields": {
+    "product": 65,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Serein Sofa in Living Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.337Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 66,
+  "fields": {
+    "product": 66,
+    "image": "products/demo/linea-sofa.jpg",
+    "alt_text": "Sola Dining Chair in Dining Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.371Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 67,
+  "fields": {
+    "product": 67,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Nora Bed in Bedroom",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.387Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 68,
+  "fields": {
+    "product": 68,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Aster Writing Desk in Home Office",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.405Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 69,
+  "fields": {
+    "product": 69,
+    "image": "products/demo/willow-counter-stool.jpg",
+    "alt_text": "Entry Console in Hallway",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.426Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 70,
+  "fields": {
+    "product": 70,
+    "image": "products/demo/maison-accent-chair.jpg",
+    "alt_text": "Terra Lounge Chair in Outdoor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.454Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 71,
+  "fields": {
+    "product": 71,
+    "image": "products/demo/nami-living-room.jpg",
+    "alt_text": "Arco Ceramic Vase in Home Decor",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.471Z"
+  }
+},
+{
+  "model": "products.productimage",
+  "pk": 72,
+  "fields": {
+    "product": 72,
+    "image": "products/demo/kinari-leather-sofa.jpg",
+    "alt_text": "Stillness Prayer Mat in Prayer Room",
+    "sort_order": 0,
+    "created_at": "2026-11-22T05:50:56.488Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 1,
+  "fields": {
+    "user": null,
+    "guest_token": "ae9d7200-b269-4def-813c-bf83dc730d43",
+    "created_at": "2026-11-21T15:53:51.306Z",
+    "updated_at": "2026-11-21T15:53:51.306Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 2,
+  "fields": {
+    "user": null,
+    "guest_token": "b35a4460-9c82-435d-b6d2-dbc5faa2719d",
+    "created_at": "2026-11-21T15:53:51.546Z",
+    "updated_at": "2026-11-21T15:53:51.546Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 3,
+  "fields": {
+    "user": null,
+    "guest_token": "06242d47-5e65-408b-acb3-f871dbe515aa",
+    "created_at": "2026-11-21T16:24:36.773Z",
+    "updated_at": "2026-11-21T16:24:36.774Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 4,
+  "fields": {
+    "user": null,
+    "guest_token": "00d6a6db-01f9-405b-8802-0d31416c06e9",
+    "created_at": "2026-11-21T16:24:36.966Z",
+    "updated_at": "2026-11-21T16:24:36.966Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 5,
+  "fields": {
+    "user": null,
+    "guest_token": "40602946-a364-4003-bf83-3a88bb104e1b",
+    "created_at": "2026-11-22T04:45:47.782Z",
+    "updated_at": "2026-11-22T04:45:47.782Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 7,
+  "fields": {
+    "user": null,
+    "guest_token": "067174f2-4cf2-4fcd-9409-0a8108e1b6d9",
+    "created_at": "2026-11-22T09:32:16.993Z",
+    "updated_at": "2026-11-22T09:32:16.995Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 8,
+  "fields": {
+    "user": null,
+    "guest_token": "309282a1-1aa4-471c-9a11-914fb60bfd2d",
+    "created_at": "2026-11-22T09:32:17.517Z",
+    "updated_at": "2026-11-22T09:32:17.517Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "guest_token": "ddc933c5-4bbe-4b3d-8058-76cf6ba6b53a",
+    "created_at": "2026-11-22T15:01:52.725Z",
+    "updated_at": "2026-11-22T15:01:52.725Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 15,
+  "fields": {
+    "user": null,
+    "guest_token": "13ea83d5-f1c6-4ed0-8b88-cea0e59ce1ac",
+    "created_at": "2026-11-23T04:18:51.802Z",
+    "updated_at": "2026-11-23T04:18:51.802Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 16,
+  "fields": {
+    "user": null,
+    "guest_token": "39eaf374-15dc-413b-a676-7a9ce33d1505",
+    "created_at": "2026-11-23T04:18:51.935Z",
+    "updated_at": "2026-11-23T04:18:51.935Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 19,
+  "fields": {
+    "user": null,
+    "guest_token": "b08ec8b7-7cc9-4ac7-9d02-d5dfc4544b59",
+    "created_at": "2026-12-01T07:40:51.428Z",
+    "updated_at": "2026-12-01T07:40:51.429Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 20,
+  "fields": {
+    "user": null,
+    "guest_token": "0bf92192-9158-4996-94d9-d1655b98d2ac",
+    "created_at": "2026-12-01T07:40:52.228Z",
+    "updated_at": "2026-12-01T07:40:52.228Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 21,
+  "fields": {
+    "user": null,
+    "guest_token": "7d0b8a20-971e-4a34-be6e-49a141ee8632",
+    "created_at": "2026-12-01T07:41:09.454Z",
+    "updated_at": "2026-12-01T07:41:09.454Z"
+  }
+},
+{
+  "model": "cart.cart",
+  "pk": 22,
+  "fields": {
+    "user": null,
+    "guest_token": "c746a54b-e1c0-4406-a82e-b87badff84d0",
+    "created_at": "2026-12-01T07:41:09.802Z",
+    "updated_at": "2026-12-01T07:41:09.802Z"
+  }
+},
+{
+  "model": "cart.cartitem",
+  "pk": 28,
+  "fields": {
+    "cart": 9,
+    "product": 17,
+    "quantity": 1,
+    "created_at": "2026-11-23T08:26:03.087Z",
+    "updated_at": "2026-11-23T08:26:03.087Z"
+  }
+},
+{
+  "model": "wishlist.wishlist",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:01:52.747Z",
+    "updated_at": "2026-11-22T15:01:52.747Z"
+  }
+},
+{
+  "model": "wishlist.wishlistitem",
+  "pk": 1,
+  "fields": {
+    "wishlist": 1,
+    "product": 3,
+    "created_at": "2026-11-22T15:01:52.857Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 1,
+  "fields": {
+    "order_number": "FN-9E6403C35555",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "118800.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "118800.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "4ea68d14-58a6-4393-9a5b-c976a2e86fc0",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T15:05:15.609Z",
+    "updated_at": "2026-11-22T15:05:15.609Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 2,
+  "fields": {
+    "order_number": "FN-B47C258D58EB",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "pending",
+    "payment_method": "razorpay",
+    "payment_status": "pending",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "ba893566-8b01-44af-ae67-eafdfe2be7f2",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T15:12:10.366Z",
+    "updated_at": "2026-11-22T15:12:10.366Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 3,
+  "fields": {
+    "order_number": "FN-468FE961C752",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "razorpay",
+    "payment_status": "paid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "5dbc44e6-d50f-433b-9174-78d74bba4e9f",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T15:18:22.526Z",
+    "updated_at": "2026-11-22T15:19:44.336Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 4,
+  "fields": {
+    "order_number": "FN-EAD6D107A0A6",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "razorpay",
+    "payment_status": "paid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "8e473719-3de0-416b-9d70-2d11ee9909cb",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T15:21:44.069Z",
+    "updated_at": "2026-11-22T15:22:25.794Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 5,
+  "fields": {
+    "order_number": "FN-AEE2086400C7",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "53f12746-4280-4caa-892b-797eebd6e2b2",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T15:24:18.658Z",
+    "updated_at": "2026-11-22T15:24:18.658Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 6,
+  "fields": {
+    "order_number": "FN-911C8FCA9D0C",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "razorpay",
+    "payment_status": "paid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "5212cac6-69bb-485a-b2ce-4974e425b0c1",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T15:25:02.849Z",
+    "updated_at": "2026-11-22T15:25:36.873Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 7,
+  "fields": {
+    "order_number": "FN-53AC7F8841EF",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "f33942b4-003f-41ba-ae8f-42178f382462",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T16:11:00.392Z",
+    "updated_at": "2026-11-22T16:11:00.392Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 8,
+  "fields": {
+    "order_number": "FN-E24117E6F92E",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "ad90692a-eb3c-4826-87ad-d4c37391876d",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T16:11:41.868Z",
+    "updated_at": "2026-11-22T16:11:41.868Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 9,
+  "fields": {
+    "order_number": "FN-31A495FA674F",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "16900.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16900.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "2d8c83c6-1166-4fa6-b5b8-55af6d1433ea",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T16:51:12.284Z",
+    "updated_at": "2026-11-22T16:51:12.284Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 10,
+  "fields": {
+    "order_number": "FN-6433D8216656",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "razorpay",
+    "payment_status": "paid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "00dfc78f-9a50-4002-b2e3-2387d339bbe1",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-22T16:51:48.245Z",
+    "updated_at": "2026-11-22T16:52:30.951Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 11,
+  "fields": {
+    "order_number": "FN-4760E9B526FC",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "16360.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16360.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "9c88ea7b-fe34-46ef-ab2b-de639f1d7d04",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-23T06:29:36.107Z",
+    "updated_at": "2026-11-23T06:29:36.107Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 12,
+  "fields": {
+    "order_number": "FN-E92ADED2C2F4",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "razorpay",
+    "payment_status": "paid",
+    "coupon": null,
+    "subtotal": "16900.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "16900.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "93207655-85c6-4394-b998-410d05b6bb57",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-23T06:30:43.457Z",
+    "updated_at": "2026-11-23T06:31:44.159Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 13,
+  "fields": {
+    "order_number": "FN-6A0AE00898BF",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "cod",
+    "payment_status": "unpaid",
+    "coupon": null,
+    "subtotal": "78850.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "78850.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "18dc0c3e-fbd3-48a8-89e5-43ba9420865b",
+    "checkout_fingerprint": "a57f4ff816cd258cb2f4be8b553b60b436eeed3c5a3f83e8f39a394f825b769d",
+    "cancelled_at": null,
+    "created_at": "2026-11-23T07:49:48.995Z",
+    "updated_at": "2026-11-23T07:49:48.995Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 14,
+  "fields": {
+    "order_number": "FN-B38C811200BD",
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "status": "confirmed",
+    "payment_method": "razorpay",
+    "payment_status": "paid",
+    "coupon": null,
+    "subtotal": "74920.00",
+    "discount_amount": "0.00",
+    "shipping_amount": "0.00",
+    "tax_amount": "0.00",
+    "total_amount": "74920.00",
+    "shipping_full_name": "Geetha",
+    "shipping_phone": "987456321",
+    "shipping_address_line_1": "307 sathya nagar",
+    "shipping_address_line_2": "",
+    "shipping_city": "salem",
+    "shipping_state": "tamilnadu",
+    "shipping_postal_code": "636003",
+    "shipping_country": "India",
+    "delivery_instructions": "",
+    "tracking_number": "",
+    "checkout_key": "aa21c185-76e7-4d2d-8568-a826491b6991",
+    "checkout_fingerprint": "6799e3290f7dfc54257929fab995d1341300e8137183b69d5504e9f311ca874f",
+    "cancelled_at": null,
+    "created_at": "2026-11-23T08:24:45.081Z",
+    "updated_at": "2026-11-23T08:25:27.980Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "product": 48,
+    "product_name": "Shade Bistro Set",
+    "sku": "DEMO-OUTDOOR-08",
+    "quantity": 2,
+    "unit_price": "39950.00",
+    "created_at": "2026-11-22T15:05:15.699Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 2,
+  "fields": {
+    "order": 1,
+    "product": 68,
+    "product_name": "Aster Writing Desk",
+    "sku": "DEMO-HOMEOFFICE-09",
+    "quantity": 1,
+    "unit_price": "38900.00",
+    "created_at": "2026-11-22T15:05:15.733Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 2,
+    "product": 57,
+    "product_name": "Stillness Prayer Mat",
+    "sku": "DEMO-PRAYERROOM-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T15:12:10.377Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 3,
+    "product": 57,
+    "product_name": "Stillness Prayer Mat",
+    "sku": "DEMO-PRAYERROOM-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T15:18:22.536Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 5,
+  "fields": {
+    "order": 4,
+    "product": 57,
+    "product_name": "Stillness Prayer Mat",
+    "sku": "DEMO-PRAYERROOM-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T15:21:44.082Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 6,
+  "fields": {
+    "order": 5,
+    "product": 41,
+    "product_name": "Terra Lounge Chair",
+    "sku": "DEMO-OUTDOOR-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T15:24:18.665Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 7,
+  "fields": {
+    "order": 6,
+    "product": 49,
+    "product_name": "Arco Ceramic Vase",
+    "sku": "DEMO-HOMEDECOR-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T15:25:02.859Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 8,
+  "fields": {
+    "order": 7,
+    "product": 57,
+    "product_name": "Stillness Prayer Mat",
+    "sku": "DEMO-PRAYERROOM-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T16:11:00.410Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 9,
+  "fields": {
+    "order": 8,
+    "product": 41,
+    "product_name": "Terra Lounge Chair",
+    "sku": "DEMO-OUTDOOR-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T16:11:41.881Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 10,
+  "fields": {
+    "order": 9,
+    "product": 6,
+    "product_name": "Nami Coffee Table",
+    "sku": "DEMO-NAMI-TABLE",
+    "quantity": 1,
+    "unit_price": "16900.00",
+    "created_at": "2026-11-22T16:51:12.299Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 11,
+  "fields": {
+    "order": 10,
+    "product": 49,
+    "product_name": "Arco Ceramic Vase",
+    "sku": "DEMO-HOMEDECOR-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-22T16:51:48.254Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 12,
+  "fields": {
+    "order": 11,
+    "product": 49,
+    "product_name": "Arco Ceramic Vase",
+    "sku": "DEMO-HOMEDECOR-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-23T06:29:36.236Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 13,
+  "fields": {
+    "order": 12,
+    "product": 6,
+    "product_name": "Nami Coffee Table",
+    "sku": "DEMO-NAMI-TABLE",
+    "quantity": 1,
+    "unit_price": "16900.00",
+    "created_at": "2026-11-23T06:30:43.469Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 14,
+  "fields": {
+    "order": 13,
+    "product": 56,
+    "product_name": "Botanical Art Frame",
+    "sku": "DEMO-HOMEDECOR-08",
+    "quantity": 1,
+    "unit_price": "39950.00",
+    "created_at": "2026-11-23T07:49:49.007Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 15,
+  "fields": {
+    "order": 13,
+    "product": 71,
+    "product_name": "Arco Ceramic Vase",
+    "sku": "DEMO-HOMEDECOR-09",
+    "quantity": 1,
+    "unit_price": "38900.00",
+    "created_at": "2026-11-23T07:49:49.021Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 16,
+  "fields": {
+    "order": 14,
+    "product": 4,
+    "product_name": "Sola Dining Table",
+    "sku": "DEMO-SOLA-DINING",
+    "quantity": 1,
+    "unit_price": "42200.00",
+    "created_at": "2026-11-23T08:24:45.095Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 17,
+  "fields": {
+    "order": 14,
+    "product": 33,
+    "product_name": "Entry Console",
+    "sku": "DEMO-HALLWAY-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-23T08:24:45.104Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 18,
+  "fields": {
+    "order": 14,
+    "product": 49,
+    "product_name": "Arco Ceramic Vase",
+    "sku": "DEMO-HOMEDECOR-01",
+    "quantity": 1,
+    "unit_price": "16360.00",
+    "created_at": "2026-11-23T08:24:45.108Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:05:15.681Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:12:10.369Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:18:22.528Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 4,
+  "fields": {
+    "order": 3,
+    "previous_status": "pending",
+    "status": "confirmed",
+    "note": "Payment verified with Razorpay.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:19:44.361Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 5,
+  "fields": {
+    "order": 4,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:21:44.074Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 6,
+  "fields": {
+    "order": 4,
+    "previous_status": "pending",
+    "status": "confirmed",
+    "note": "Payment verified with Razorpay.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:22:25.808Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 7,
+  "fields": {
+    "order": 5,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:24:18.662Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 8,
+  "fields": {
+    "order": 6,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:25:02.853Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 9,
+  "fields": {
+    "order": 6,
+    "previous_status": "pending",
+    "status": "confirmed",
+    "note": "Payment verified with Razorpay.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:25:36.885Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 10,
+  "fields": {
+    "order": 7,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:11:00.397Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 11,
+  "fields": {
+    "order": 8,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:11:41.873Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 12,
+  "fields": {
+    "order": 9,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:51:12.289Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 13,
+  "fields": {
+    "order": 10,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:51:48.248Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 14,
+  "fields": {
+    "order": 10,
+    "previous_status": "pending",
+    "status": "confirmed",
+    "note": "Payment verified with Razorpay.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:52:30.964Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 15,
+  "fields": {
+    "order": 11,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T06:29:36.214Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 16,
+  "fields": {
+    "order": 12,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T06:30:43.462Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 17,
+  "fields": {
+    "order": 12,
+    "previous_status": "pending",
+    "status": "confirmed",
+    "note": "Payment verified with Razorpay.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T06:31:44.188Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 18,
+  "fields": {
+    "order": 13,
+    "previous_status": "",
+    "status": "confirmed",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T07:49:49.002Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 19,
+  "fields": {
+    "order": 14,
+    "previous_status": "",
+    "status": "pending",
+    "note": "Order placed.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T08:24:45.090Z"
+  }
+},
+{
+  "model": "orders.orderstatushistory",
+  "pk": 20,
+  "fields": {
+    "order": 14,
+    "previous_status": "pending",
+    "status": "confirmed",
+    "note": "Payment verified with Razorpay.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T08:25:28.013Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": "2026-11-22T15:05:21.190Z",
+    "created_at": "2026-11-22T15:05:15.796Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 2,
+  "fields": {
+    "order": 3,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:19:44.385Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "event": "payment",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:19:47.233Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 4,
+  "fields": {
+    "order": 4,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:22:25.828Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 5,
+  "fields": {
+    "order": 4,
+    "event": "payment",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:22:48.680Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 6,
+  "fields": {
+    "order": 5,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:24:18.689Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 7,
+  "fields": {
+    "order": 6,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:25:36.927Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 8,
+  "fields": {
+    "order": 6,
+    "event": "payment",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T15:25:40.128Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 9,
+  "fields": {
+    "order": 7,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T16:11:00.439Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 10,
+  "fields": {
+    "order": 8,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T16:11:41.911Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 11,
+  "fields": {
+    "order": 9,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T16:51:12.337Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 12,
+  "fields": {
+    "order": 10,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T16:52:30.982Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 13,
+  "fields": {
+    "order": 10,
+    "event": "payment",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-22T16:52:33.823Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 14,
+  "fields": {
+    "order": 11,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-23T06:29:36.310Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 15,
+  "fields": {
+    "order": 12,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-23T06:31:44.219Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 16,
+  "fields": {
+    "order": 12,
+    "event": "payment",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-23T06:31:47.485Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 17,
+  "fields": {
+    "order": 13,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-23T07:49:49.051Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 18,
+  "fields": {
+    "order": 14,
+    "event": "confirmation",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-23T08:25:28.037Z"
+  }
+},
+{
+  "model": "orders.orderemailevent",
+  "pk": 19,
+  "fields": {
+    "order": 14,
+    "event": "payment",
+    "claimed_at": null,
+    "sent_at": null,
+    "created_at": "2026-11-23T08:25:30.553Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 1,
+  "fields": {
+    "product": 48,
+    "order_item": 1,
+    "reason": "order",
+    "quantity_change": -2,
+    "stock_after": 11,
+    "note": "Reserved for FN-9E6403C35555.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:05:15.712Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 2,
+  "fields": {
+    "product": 68,
+    "order_item": 2,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 13,
+    "note": "Reserved for FN-9E6403C35555.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:05:15.734Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 3,
+  "fields": {
+    "product": 57,
+    "order_item": 3,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 5,
+    "note": "Reserved for FN-B47C258D58EB.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:12:10.379Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 4,
+  "fields": {
+    "product": 57,
+    "order_item": 4,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 4,
+    "note": "Reserved for FN-468FE961C752.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:18:22.539Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 5,
+  "fields": {
+    "product": 57,
+    "order_item": 5,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 3,
+    "note": "Reserved for FN-EAD6D107A0A6.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:21:44.085Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 6,
+  "fields": {
+    "product": 41,
+    "order_item": 6,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 5,
+    "note": "Reserved for FN-AEE2086400C7.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:24:18.667Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 7,
+  "fields": {
+    "product": 49,
+    "order_item": 7,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 5,
+    "note": "Reserved for FN-911C8FCA9D0C.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T15:25:02.862Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 8,
+  "fields": {
+    "product": 57,
+    "order_item": 8,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 2,
+    "note": "Reserved for FN-53AC7F8841EF.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:11:00.411Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 9,
+  "fields": {
+    "product": 41,
+    "order_item": 9,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 4,
+    "note": "Reserved for FN-E24117E6F92E.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:11:41.884Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 10,
+  "fields": {
+    "product": 6,
+    "order_item": 10,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 8,
+    "note": "Reserved for FN-31A495FA674F.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:51:12.304Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 11,
+  "fields": {
+    "product": 49,
+    "order_item": 11,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 4,
+    "note": "Reserved for FN-6433D8216656.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-22T16:51:48.256Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 12,
+  "fields": {
+    "product": 49,
+    "order_item": 12,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 3,
+    "note": "Reserved for FN-4760E9B526FC.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T06:29:36.243Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 13,
+  "fields": {
+    "product": 6,
+    "order_item": 13,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 7,
+    "note": "Reserved for FN-E92ADED2C2F4.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T06:30:43.471Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 14,
+  "fields": {
+    "product": 56,
+    "order_item": 14,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 12,
+    "note": "Reserved for FN-6A0AE00898BF.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T07:49:49.014Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 15,
+  "fields": {
+    "product": 71,
+    "order_item": 15,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 13,
+    "note": "Reserved for FN-6A0AE00898BF.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T07:49:49.022Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 16,
+  "fields": {
+    "product": 4,
+    "order_item": 16,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 4,
+    "note": "Reserved for FN-B38C811200BD.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T08:24:45.099Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 17,
+  "fields": {
+    "product": 33,
+    "order_item": 17,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 5,
+    "note": "Reserved for FN-B38C811200BD.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T08:24:45.105Z"
+  }
+},
+{
+  "model": "orders.inventorytransaction",
+  "pk": 18,
+  "fields": {
+    "product": 49,
+    "order_item": 18,
+    "reason": "order",
+    "quantity_change": -1,
+    "stock_after": 2,
+    "note": "Reserved for FN-B38C811200BD.",
+    "changed_by": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "created_at": "2026-11-23T08:24:45.109Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "provider": "cod",
+    "status": "created",
+    "amount": "118800.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-22T15:05:15.737Z",
+    "updated_at": "2026-11-22T15:05:15.737Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "provider": "razorpay",
+    "status": "created",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3GZ6BM0MgZvKe",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-22T15:12:10.382Z",
+    "updated_at": "2026-11-22T15:12:10.789Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "provider": "razorpay",
+    "status": "captured",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3GfeRhxRMCb60",
+    "gateway_payment_id": "pay_U3GgeBextRdPFe",
+    "gateway_signature": "8714e426f19ee998570eb6af5137a011b0212b7bef761164ae4ed79d61bb1807",
+    "failure_reason": "",
+    "created_at": "2026-11-22T15:18:22.545Z",
+    "updated_at": "2026-11-22T15:19:44.329Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 4,
+  "fields": {
+    "order": 4,
+    "provider": "razorpay",
+    "status": "captured",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3GjCRF0f50zdQ",
+    "gateway_payment_id": "pay_U3GjYlySqph2WW",
+    "gateway_signature": "0f60a3f6a36d06d9975e71a2e2966bb9945edff46a634a21a05e841f8ebf485c",
+    "failure_reason": "",
+    "created_at": "2026-11-22T15:21:44.087Z",
+    "updated_at": "2026-11-22T15:22:25.761Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 5,
+  "fields": {
+    "order": 5,
+    "provider": "cod",
+    "status": "created",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-22T15:24:18.670Z",
+    "updated_at": "2026-11-22T15:24:18.670Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 6,
+  "fields": {
+    "order": 6,
+    "provider": "razorpay",
+    "status": "captured",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3GmhKyS5ZEdJv",
+    "gateway_payment_id": "pay_U3GmwSmNabQ8x5",
+    "gateway_signature": "9b2e4b89976cc3615eabb54c48de8229bfecc643b443c5b14cf2122722cfd54d",
+    "failure_reason": "",
+    "created_at": "2026-11-22T15:25:02.864Z",
+    "updated_at": "2026-11-22T15:25:36.869Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 7,
+  "fields": {
+    "order": 7,
+    "provider": "cod",
+    "status": "created",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-22T16:11:00.414Z",
+    "updated_at": "2026-11-22T16:11:00.414Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 8,
+  "fields": {
+    "order": 8,
+    "provider": "cod",
+    "status": "created",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-22T16:11:41.890Z",
+    "updated_at": "2026-11-22T16:11:41.890Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 9,
+  "fields": {
+    "order": 9,
+    "provider": "cod",
+    "status": "created",
+    "amount": "16900.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-22T16:51:12.311Z",
+    "updated_at": "2026-11-22T16:51:12.311Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 10,
+  "fields": {
+    "order": 10,
+    "provider": "razorpay",
+    "status": "captured",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3IGLO3ew0w35S",
+    "gateway_payment_id": "pay_U3IGivE4XJC6qx",
+    "gateway_signature": "d8b7b2e3a8cf29035b2b1c257431136114c84176086e04dc0482320f707c954e",
+    "failure_reason": "",
+    "created_at": "2026-11-22T16:51:48.259Z",
+    "updated_at": "2026-11-22T16:52:30.942Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 11,
+  "fields": {
+    "order": 11,
+    "provider": "cod",
+    "status": "created",
+    "amount": "16360.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-23T06:29:36.254Z",
+    "updated_at": "2026-11-23T06:29:36.254Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 12,
+  "fields": {
+    "order": 12,
+    "provider": "razorpay",
+    "status": "captured",
+    "amount": "16900.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3WDP8ii07iY10",
+    "gateway_payment_id": "pay_U3WE5YpkB3uOH3",
+    "gateway_signature": "d8d82ee1eb45c36537abeb3588f60a75ffeea72ec015832a1d081e1d98436762",
+    "failure_reason": "",
+    "created_at": "2026-11-23T06:30:43.475Z",
+    "updated_at": "2026-11-23T06:31:44.147Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 13,
+  "fields": {
+    "order": 13,
+    "provider": "cod",
+    "status": "created",
+    "amount": "78850.00",
+    "currency": "INR",
+    "gateway_order_id": "",
+    "gateway_payment_id": null,
+    "gateway_signature": "",
+    "failure_reason": "",
+    "created_at": "2026-11-23T07:49:49.025Z",
+    "updated_at": "2026-11-23T07:49:49.025Z"
+  }
+},
+{
+  "model": "payments.payment",
+  "pk": 14,
+  "fields": {
+    "order": 14,
+    "provider": "razorpay",
+    "status": "captured",
+    "amount": "74920.00",
+    "currency": "INR",
+    "gateway_order_id": "order_U3Y9rDs6J9YCL3",
+    "gateway_payment_id": "pay_U3YAF66rjKZzUu",
+    "gateway_signature": "8a12b949afaf98caf85136d0eabfa13e8bf3c18910036f3f181fc78b49a7d90d",
+    "failure_reason": "",
+    "created_at": "2026-11-23T08:24:45.112Z",
+    "updated_at": "2026-11-23T08:25:27.969Z"
+  }
+},
+{
+  "model": "communications.contactmessage",
+  "pk": 1,
+  "fields": {
+    "user": null,
+    "name": "geetha",
+    "email": "geetharamalingam6@gmail.com",
+    "phone": "12354862336",
+    "subject": "hi",
+    "message": "hello",
+    "is_resolved": false,
+    "created_at": "2026-11-22T07:06:34.509Z"
+  }
+},
+{
+  "model": "communications.contactmessage",
+  "pk": 2,
+  "fields": {
+    "user": null,
+    "name": "geetha ramalingam",
+    "email": "geetharamalingam6@gmail.com",
+    "phone": "12354862336",
+    "subject": "hi",
+    "message": "hello",
+    "is_resolved": false,
+    "created_at": "2026-11-22T16:57:34.632Z"
+  }
+},
+{
+  "model": "communications.newslettersubscriber",
+  "pk": 1,
+  "fields": {
+    "email": "geetharamalingam6@gmail.com",
+    "is_active": true,
+    "subscribed_at": "2026-11-22T07:03:52.938Z",
+    "unsubscribed_at": null
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "742b93d4dee1442fb7a259dd2583e75b",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2NDUxMiwiaWF0IjoxNzk1MzU5NzEyLCJqdGkiOiI3NDJiOTNkNGRlZTE0NDJmYjdhMjU5ZGQyNTgzZTc1YiIsInVzZXJfaWQiOiIxIn0.697ZG0syDiyAP3HCW4jwyvHH9h_lo3wt4CCuev6eGBE",
+    "created_at": "2026-11-22T15:01:52.139Z",
+    "expires_at": "2026-11-29T15:01:52Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "ef237adb3d6149d8bbf129a6cb0c9ebb",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2NTQ5MiwiaWF0IjoxNzk1MzYwNjkyLCJqdGkiOiJlZjIzN2FkYjNkNjE0OWQ4YmJmMTI5YTZjYjBjOWViYiIsInVzZXJfaWQiOiIxIn0.PJujIs7IFvjbNesvMk4-E2omETta_lJqP0biuwrlNwE",
+    "created_at": "2026-11-22T15:18:12.015Z",
+    "expires_at": "2026-11-29T15:18:12Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "f5bb366f4ae84bbd9221ca1294e8b757",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2NTQ5MiwiaWF0IjoxNzk1MzYwNjkyLCJqdGkiOiJmNWJiMzY2ZjRhZTg0YmJkOTIyMWNhMTI5NGU4Yjc1NyIsInVzZXJfaWQiOiIxIn0.uT-0Bgq2W7QuAKEWDJYJz_KgXszi_flwPLN05tPsrOo",
+    "created_at": "2026-11-22T15:18:12.011Z",
+    "expires_at": "2026-11-29T15:18:12Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "e01432ff9a7e41b5b2e53352cc26fab8",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2NTQ5MiwiaWF0IjoxNzk1MzYwNjkyLCJqdGkiOiJlMDE0MzJmZjlhN2U0MWI1YjJlNTMzNTJjYzI2ZmFiOCIsInVzZXJfaWQiOiIxIn0.QsSepTSybdqBJ0PI2PWlTK1n6dltGm--z8ZYliHzbhI",
+    "created_at": "2026-11-22T15:18:12.017Z",
+    "expires_at": "2026-11-29T15:18:12Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "552114b7c98442e99af5735158394180",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2NTQ5MiwiaWF0IjoxNzk1MzYwNjkyLCJqdGkiOiI1NTIxMTRiN2M5ODQ0MmU5OWFmNTczNTE1ODM5NDE4MCIsInVzZXJfaWQiOiIxIn0.v--R4V1m0KgGnzfjaQCNfsnptcclLN6CEqpIUeoXRYM",
+    "created_at": "2026-11-22T15:18:12.075Z",
+    "expires_at": "2026-11-29T15:18:12Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "62499d369d794f8c93e0f6ad59d18168",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2NTY2MCwiaWF0IjoxNzk1MzYwODYwLCJqdGkiOiI2MjQ5OWQzNjlkNzk0ZjhjOTNlMGY2YWQ1OWQxODE2OCIsInVzZXJfaWQiOiIxIn0.pzTm2MhDGTh1rxaQNlt3XsfdG_uY3O0jaFkJ9P8DIyg",
+    "created_at": "2026-11-22T15:21:00.265Z",
+    "expires_at": "2026-11-29T15:21:00Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "79d80305dab1410b860260982e8c1607",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2Njc3MSwiaWF0IjoxNzk1MzYxOTcxLCJqdGkiOiI3OWQ4MDMwNWRhYjE0MTBiODYwMjYwOTgyZThjMTYwNyIsInVzZXJfaWQiOiIxIn0.s7MRPNpUZknGQSskeEVym9QIz-3s45AWMHOBxclH65g",
+    "created_at": "2026-11-22T15:39:31.483Z",
+    "expires_at": "2026-11-29T15:39:31Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "25bc1e476efe4b7c8b8f7aadbc27dd0f",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2ODY1NiwiaWF0IjoxNzk1MzYzODU2LCJqdGkiOiIyNWJjMWU0NzZlZmU0YjdjOGI4ZjdhYWRiYzI3ZGQwZiIsInVzZXJfaWQiOiIxIn0.9GCulqkK0XZ7leA6Iu4L8med1g-0LyPedgGQJTA1H8w",
+    "created_at": "2026-11-22T16:10:56.458Z",
+    "expires_at": "2026-11-29T16:10:56Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "a58d9dbc16a649eb92c8974970bdd359",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk2OTU4OCwiaWF0IjoxNzk1MzY0Nzg4LCJqdGkiOiJhNThkOWRiYzE2YTY0OWViOTJjODk3NDk3MGJkZDM1OSIsInVzZXJfaWQiOiIxIn0.R93qPZsY7t7Rlg3cjFwntZ8fEk2ZAPxIhMCmsGbQ8zc",
+    "created_at": "2026-11-22T16:26:28.189Z",
+    "expires_at": "2026-11-29T16:26:28Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "fa0f778266914313b50f64a7225c3f8e",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTk3MTA2MSwiaWF0IjoxNzk1MzY2MjYxLCJqdGkiOiJmYTBmNzc4MjY2OTE0MzEzYjUwZjY0YTcyMjVjM2Y4ZSIsInVzZXJfaWQiOiIxIn0.A6ILjqPAXIZjcCaU7oSoYgP6scsC9ncJqkpWZYcpRRI",
+    "created_at": "2026-11-22T16:51:01.894Z",
+    "expires_at": "2026-11-29T16:51:01Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "164bb24b28b34f7d8463a0761b4227e1",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAwMzgyNywiaWF0IjoxNzk1Mzk5MDI3LCJqdGkiOiIxNjRiYjI0YjI4YjM0ZjdkODQ2M2EwNzYxYjQyMjdlMSIsInVzZXJfaWQiOiIxIn0.vDVk4E5LkYmLN-YHFiF1boUf_4SpaEOjcPU0sYHaapI",
+    "created_at": "2026-11-23T01:57:07.590Z",
+    "expires_at": "2026-11-30T01:57:07Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "169bbd88103e4983b2837d06501d65af",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAwMzgyNywiaWF0IjoxNzk1Mzk5MDI3LCJqdGkiOiIxNjliYmQ4ODEwM2U0OTgzYjI4MzdkMDY1MDFkNjVhZiIsInVzZXJfaWQiOiIxIn0.AUujJ8Xm9X05W1dNV1gnz4zWZ0SUk9zPefsgQoACij0",
+    "created_at": "2026-11-23T01:57:07.848Z",
+    "expires_at": "2026-11-30T01:57:07Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "2a6651cbda754a1ab25d767f6534c77f",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAwMzgyNywiaWF0IjoxNzk1Mzk5MDI3LCJqdGkiOiIyYTY2NTFjYmRhNzU0YTFhYjI1ZDc2N2Y2NTM0Yzc3ZiIsInVzZXJfaWQiOiIxIn0.QNvUFgLMvv8eoYeR39KZ7CzYJqtewwIxfSSV8KsLewk",
+    "created_at": "2026-11-23T01:57:07.983Z",
+    "expires_at": "2026-11-30T01:57:07Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "d0b3e7717dd94ec5bd80ef87335443e3",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAwMzgyNywiaWF0IjoxNzk1Mzk5MDI3LCJqdGkiOiJkMGIzZTc3MTdkZDk0ZWM1YmQ4MGVmODczMzU0NDNlMyIsInVzZXJfaWQiOiIxIn0.0a6LqW4hygOistesvcZ1pgLs0M2bgNQYVv6QqCZNWws",
+    "created_at": "2026-11-23T01:57:07.762Z",
+    "expires_at": "2026-11-30T01:57:07Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "89dd68d89d6448ecb39747acd163ca4e",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAwMzgyNywiaWF0IjoxNzk1Mzk5MDI3LCJqdGkiOiI4OWRkNjhkODlkNjQ0OGVjYjM5NzQ3YWNkMTYzY2E0ZSIsInVzZXJfaWQiOiIxIn0.PVC8FzK3spRMPkrikpBQz25loM2b3k_tF2x-0ecm1Qg",
+    "created_at": "2026-11-23T01:57:07.605Z",
+    "expires_at": "2026-11-30T01:57:07Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 16,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "d8614cddbc5143b783ca94ad2d815ec4",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAwMzgyNywiaWF0IjoxNzk1Mzk5MDI3LCJqdGkiOiJkODYxNGNkZGJjNTE0M2I3ODNjYTk0YWQyZDgxNWVjNCIsInVzZXJfaWQiOiIxIn0.rUqs4_s3xC6udoQ9ZpHgy4rl9AYd3gdr9KD0kE-YIsE",
+    "created_at": "2026-11-23T01:57:07.600Z",
+    "expires_at": "2026-11-30T01:57:07Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 17,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "971d649a85de458bb8aab95ede0e31be",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyMDEzOCwiaWF0IjoxNzk1NDE1MzM4LCJqdGkiOiI5NzFkNjQ5YTg1ZGU0NThiYjhhYWI5NWVkZTBlMzFiZSIsInVzZXJfaWQiOiIxIn0.awK7oh_l9-7_SRrRiVp1U7lPp0AvOLUmnedlxMveY4Q",
+    "created_at": "2026-11-23T06:28:58.257Z",
+    "expires_at": "2026-11-30T06:28:58Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 18,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "a9be333d517d478290b4be78c0606ff6",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyMzE4NSwiaWF0IjoxNzk1NDE4Mzg1LCJqdGkiOiJhOWJlMzMzZDUxN2Q0NzgyOTBiNGJlNzhjMDYwNmZmNiIsInVzZXJfaWQiOiIxIn0.-ezJtgSJ3Cgobv_yuw5Kw2djruppnqrwyuX28GTTPLc",
+    "created_at": "2026-11-23T07:19:45.017Z",
+    "expires_at": "2026-11-30T07:19:45Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 19,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "d9864548a726470eb61c8dd9aa973d6c",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyMzE4NSwiaWF0IjoxNzk1NDE4Mzg1LCJqdGkiOiJkOTg2NDU0OGE3MjY0NzBlYjYxYzhkZDlhYTk3M2Q2YyIsInVzZXJfaWQiOiIxIn0.Bln7l83JL9sMLVSvMqqKqbRvVAu7MkEAhcztx8983Zc",
+    "created_at": "2026-11-23T07:19:45.056Z",
+    "expires_at": "2026-11-30T07:19:45Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 20,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "2564030195d142058b9f86b75be9d07a",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyMzE4NCwiaWF0IjoxNzk1NDE4Mzg0LCJqdGkiOiIyNTY0MDMwMTk1ZDE0MjA1OGI5Zjg2Yjc1YmU5ZDA3YSIsInVzZXJfaWQiOiIxIn0.Q6HRgO2ZAgd1MYvfNmQAlyKRLfRGcKJcQC-EoGNYTq0",
+    "created_at": "2026-11-23T07:19:44.966Z",
+    "expires_at": "2026-11-30T07:19:44Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 21,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "4df1993d22064431ae354c6167112233",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyMzE4NSwiaWF0IjoxNzk1NDE4Mzg1LCJqdGkiOiI0ZGYxOTkzZDIyMDY0NDMxYWUzNTRjNjE2NzExMjIzMyIsInVzZXJfaWQiOiIxIn0.7EVw_D05u5TwtSOtFwmux0CZ0EYkqNX-SmoOb5TKD8Y",
+    "created_at": "2026-11-23T07:19:45.009Z",
+    "expires_at": "2026-11-30T07:19:45Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 22,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "59903326080f42aca9dfb93044a41fdf",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyNDE3NywiaWF0IjoxNzk1NDE5Mzc3LCJqdGkiOiI1OTkwMzMyNjA4MGY0MmFjYTlkZmI5MzA0NGE0MWZkZiIsInVzZXJfaWQiOiIxIn0.ik_AetbWbnA4n6ttXoIuwNvLnrxLQloh__KpcfJNYuE",
+    "created_at": "2026-11-23T07:36:17.148Z",
+    "expires_at": "2026-11-30T07:36:17Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 23,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "7336c7e7c7ba41b6b8de4c65e3091ad8",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyNjU2MiwiaWF0IjoxNzk1NDIxNzYyLCJqdGkiOiI3MzM2YzdlN2M3YmE0MWI2YjhkZTRjNjVlMzA5MWFkOCIsInVzZXJfaWQiOiIxIn0.yV_NuY69DdSEgmM9brQJAXQ8mTKEvGHEra1AjEXTyDc",
+    "created_at": "2026-11-23T08:16:02.477Z",
+    "expires_at": "2026-11-30T08:16:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 24,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "19673072397a4d9a95852c2b388948f0",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyNjU2MiwiaWF0IjoxNzk1NDIxNzYyLCJqdGkiOiIxOTY3MzA3MjM5N2E0ZDlhOTU4NTJjMmIzODg5NDhmMCIsInVzZXJfaWQiOiIxIn0.dLinUdAlO_9aec8Redb5LihTotqeTFYX1QP7e9a-f9Q",
+    "created_at": "2026-11-23T08:16:02.420Z",
+    "expires_at": "2026-11-30T08:16:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 25,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "10d9436bc6ad4dfbb1982f37303e5faf",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyNjU2MiwiaWF0IjoxNzk1NDIxNzYyLCJqdGkiOiIxMGQ5NDM2YmM2YWQ0ZGZiYjE5ODJmMzczMDNlNWZhZiIsInVzZXJfaWQiOiIxIn0.VF2854mUNHwStWuZjicIX6x4yNgpYJYGTABzdfs0Bz8",
+    "created_at": "2026-11-23T08:16:02.452Z",
+    "expires_at": "2026-11-30T08:16:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 26,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "ca1f2e4c5d8a4d70bd1883ac1e646575",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyNjU2MiwiaWF0IjoxNzk1NDIxNzYyLCJqdGkiOiJjYTFmMmU0YzVkOGE0ZDcwYmQxODgzYWMxZTY0NjU3NSIsInVzZXJfaWQiOiIxIn0.iL6aEfHThLVuCXZm1VKn3clrLtw94RNXBGvYVX1eSxE",
+    "created_at": "2026-11-23T08:16:02.435Z",
+    "expires_at": "2026-11-30T08:16:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 27,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "032e9912a0714d21a25b7598f57610d9",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAyNzA2OSwiaWF0IjoxNzk1NDIyMjY5LCJqdGkiOiIwMzJlOTkxMmEwNzE0ZDIxYTI1Yjc1OThmNTc2MTBkOSIsInVzZXJfaWQiOiIxIn0.WockdtCWC2wCk4bN9QhLD0VW7FNIt9NS28or226Bo9Q",
+    "created_at": "2026-11-23T08:24:29.825Z",
+    "expires_at": "2026-11-30T08:24:29Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 28,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "96d5737590354b75a14dc7a8211084d3",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAzMzQwMiwiaWF0IjoxNzk1NDI4NjAyLCJqdGkiOiI5NmQ1NzM3NTkwMzU0Yjc1YTE0ZGM3YTgyMTEwODRkMyIsInVzZXJfaWQiOiIxIn0.VeNheJl1l2WjLyL5uAtkVM2rVfrCY6J_OZR-Hszn7pk",
+    "created_at": "2026-11-23T10:10:02.008Z",
+    "expires_at": "2026-11-30T10:10:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 29,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "df66cb3a89bb4a84aa6e8d1760023e5c",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAzMzQwMiwiaWF0IjoxNzk1NDI4NjAyLCJqdGkiOiJkZjY2Y2IzYTg5YmI0YTg0YWE2ZThkMTc2MDAyM2U1YyIsInVzZXJfaWQiOiIxIn0.OXA3xRKQqN18OiAA-g5gFCe7XuIQfB3fPOnoOl9rpnU",
+    "created_at": "2026-11-23T10:10:02.007Z",
+    "expires_at": "2026-11-30T10:10:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 30,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "2b34995e09d9460db1f69e684427ebde",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAzMzQwMiwiaWF0IjoxNzk1NDI4NjAyLCJqdGkiOiIyYjM0OTk1ZTA5ZDk0NjBkYjFmNjllNjg0NDI3ZWJkZSIsInVzZXJfaWQiOiIxIn0.I06VY_TgylV8PWQ6tKn328H1QGlS0L1zcunmPbpUqkg",
+    "created_at": "2026-11-23T10:10:02.083Z",
+    "expires_at": "2026-11-30T10:10:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 31,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "3548dc3dbabf488385b6bbd154cac3dd",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAzMzQwMiwiaWF0IjoxNzk1NDI4NjAyLCJqdGkiOiIzNTQ4ZGMzZGJhYmY0ODgzODViNmJiZDE1NGNhYzNkZCIsInVzZXJfaWQiOiIxIn0.lcWboTuywiJE-W4IsZ2SVxJZU_T_107S3xSXUco_RE8",
+    "created_at": "2026-11-23T10:10:02.092Z",
+    "expires_at": "2026-11-30T10:10:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 32,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "e9131154c6614904899b9271ec05e4cb",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAzMzQwMiwiaWF0IjoxNzk1NDI4NjAyLCJqdGkiOiJlOTEzMTE1NGM2NjE0OTA0ODk5YjkyNzFlYzA1ZTRjYiIsInVzZXJfaWQiOiIxIn0.BCqqA6WpVmCYCwMLjetmd6PZeiYX_2X1t4iMvl1yyzg",
+    "created_at": "2026-11-23T10:10:02.089Z",
+    "expires_at": "2026-11-30T10:10:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 33,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "8255ce0ead104524a8da1ac09dff344f",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjAzMzQwMiwiaWF0IjoxNzk1NDI4NjAyLCJqdGkiOiI4MjU1Y2UwZWFkMTA0NTI0YThkYTFhYzA5ZGZmMzQ0ZiIsInVzZXJfaWQiOiIxIn0.OV8Mbfsdq2_0cQ-y47GjxMjuwSZUosWR1fNxbGbP69Q",
+    "created_at": "2026-11-23T10:10:02.024Z",
+    "expires_at": "2026-11-30T10:10:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 34,
+  "fields": {
+    "user": [
+      "geetharamalingam6@gmail.com"
+    ],
+    "jti": "6d7bd35405014b728cc828b048cebada",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjY1NTM4NiwiaWF0IjoxNzk2MDUwNTg2LCJqdGkiOiI2ZDdiZDM1NDA1MDE0YjcyOGNjODI4YjA0OGNlYmFkYSIsInVzZXJfaWQiOiIxIn0.U_AGvmZhgJhNMlk_sza3BqVKV9QmtkZi-9_4hyZTOwY",
+    "created_at": "2026-11-30T14:56:26.169Z",
+    "expires_at": "2026-12-07T14:56:26Z"
+  }
+}
+]

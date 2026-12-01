@@ -107,53 +107,39 @@ TEMPLATES = [
 WSGI_APPLICATION = "config.wsgi.application"
 ASGI_APPLICATION = "config.asgi.application"
 
-DB_ENGINE = os.getenv("DB_ENGINE", "sqlite").lower()
+USE_SQLITE = os.getenv("USE_SQLITE", "").lower() == "true"
+
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
-if os.getenv("RENDER") and not DATABASE_URL:
-    raise ImproperlyConfigured("DATABASE_URL must be configured for the Render deployment.")
-if DATABASE_URL:
-    if dj_database_url is None:
-        raise ImproperlyConfigured(
-            "Install dj-database-url from requirements.txt to use DATABASE_URL."
-        )
-    try:
-        DATABASES = {
-            "default": dj_database_url.parse(
-                DATABASE_URL,
-                conn_max_age=600,
-                ssl_require=not DEBUG,
-            )
-        }
-    except ValueError as error:
-        raise ImproperlyConfigured("DATABASE_URL is not a valid database URL.") from error
-elif DB_ENGINE == "mysql":
-    DB_NAME = os.getenv("DB_NAME", "").strip()
-    DB_USER = os.getenv("DB_USER", "").strip()
-    DB_PASSWORD = os.getenv("DB_PASSWORD", "")
-    if not DB_NAME or not DB_USER or not DB_PASSWORD:
-        raise ImproperlyConfigured(
-            "DB_NAME, DB_USER, and DB_PASSWORD must be configured when DB_ENGINE is 'mysql'."
-        )
-    DATABASES = {
-        "default": {
-            "ENGINE": "django.db.backends.mysql",
-            "NAME": DB_NAME,
-            "USER": DB_USER,
-            "PASSWORD": DB_PASSWORD,
-            "HOST": os.getenv("DB_HOST", "127.0.0.1"),
-            "PORT": os.getenv("DB_PORT", "3306"),
-            "OPTIONS": {"charset": "utf8mb4"},
-        }
-    }
-elif DB_ENGINE == "sqlite":
+
+if USE_SQLITE:
     DATABASES = {
         "default": {
             "ENGINE": "django.db.backends.sqlite3",
             "NAME": BASE_DIR / "db.sqlite3",
         }
     }
+
+elif DATABASE_URL:
+    if dj_database_url is None:
+        raise ImproperlyConfigured(
+            "Install dj-database-url to connect to PostgreSQL."
+        )
+
+    DATABASES = {
+        "default": dj_database_url.parse(
+            DATABASE_URL,
+            conn_max_age=600,
+            ssl_require=True,
+        )
+    }
+
 else:
-    raise ImproperlyConfigured("DB_ENGINE must be either 'sqlite' or 'mysql'.")
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.sqlite3",
+            "NAME": BASE_DIR / "db.sqlite3",
+        }
+    }
 
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
