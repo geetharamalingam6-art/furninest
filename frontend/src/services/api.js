@@ -9,6 +9,20 @@ const api = axios.create({
   },
 })
 
+function clearStoredSession() {
+  window.localStorage.removeItem('furninest-access')
+  window.localStorage.removeItem('furninest-refresh')
+  window.localStorage.removeItem('furninest-user')
+  window.dispatchEvent(new Event('furninest:session-expired'))
+}
+
+function retryWithoutAuthentication(request) {
+  request._retry = true
+  request.headers.delete('Authorization')
+  clearStoredSession()
+  return api(request)
+}
+
 api.interceptors.request.use((config) => {
   const accessToken = window.localStorage.getItem('furninest-access')
   const cartToken = window.localStorage.getItem('furninest-cart-token')
@@ -34,17 +48,27 @@ api.interceptors.response.use(
     const request = error.config
     const refreshToken = window.localStorage.getItem('furninest-refresh')
     const requestUrl = String(request?.url || '')
-    const canRefresh = error.response?.status === 401
-      && !request?._retry
-      && refreshToken
+    const canHandleUnauthorized = error.response?.status === 401
+      && request
+      && !request._retry
       && !requestUrl.includes('/auth/login/')
       && !requestUrl.includes('/auth/register/')
       && !requestUrl.includes('/auth/token/refresh/')
       && !requestUrl.includes('/auth/logout/')
 
-    if (!canRefresh) return Promise.reject(error)
+    if (!canHandleUnauthorized) return Promise.reject(error)
 
     request._retry = true
+    if (!refreshToken) {
+      if (
+        !window.localStorage.getItem('furninest-access')
+        && !request.headers.get('Authorization')
+      ) {
+        return Promise.reject(error)
+      }
+      return retryWithoutAuthentication(request)
+    }
+
     try {
       const { data } = await axios.post(
         `${api.defaults.baseURL}/auth/token/refresh/`,
@@ -56,10 +80,10 @@ api.interceptors.response.use(
       request.headers.Authorization = `Bearer ${data.access}`
       return api(request)
     } catch (refreshError) {
-      window.localStorage.removeItem('furninest-access')
-      window.localStorage.removeItem('furninest-refresh')
-      window.dispatchEvent(new Event('furninest:session-expired'))
-      return Promise.reject(refreshError)
+      if (![400, 401].includes(refreshError.response?.status)) {
+        return Promise.reject(refreshError)
+      }
+      return retryWithoutAuthentication(request)
     }
   },
 )
