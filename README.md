@@ -35,7 +35,7 @@ The Django service (`furninest-rfui.onrender.com`) hosts the API and uploaded me
 
 After the static site is created, copy its public URL from Render and set `FRONTEND_BASE_URL` to that URL in the existing Django service's environment. Django uses this value to allow the storefront's API requests. Open the Static Site URL—not the backend URL—to view the app.
 
-On the existing Django service, run `python manage.py migrate` as a Render Pre-Deploy Command (with `backend` as the service root directory). The product API annotates products with review data, so its migrations must be applied before the release. If `/api/products/` returns HTTP 500, check the service logs and run this migration from the Render Shell to bring the database schema up to date.
+On the existing Django service, run `python manage.py migrate --noinput` before serving each deployment (with `backend` as the service root directory). On a paid web service, set this as the Pre-Deploy Command. Render's Free plan does not support Pre-Deploy Commands, so set the Start Command to `python manage.py migrate --noinput && gunicorn config.wsgi:application`. The product API annotates products with review data, so its migrations must be applied; if `/api/products/` still returns HTTP 500, inspect the service logs for the database error.
 
 ## Catalog and storefront
 
